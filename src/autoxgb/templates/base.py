@@ -218,10 +218,10 @@ class DomainTemplate(ABC):
             "domain": self.domain,
             "use_case": self.use_case,
             "description": self.description,
-            "required_features": self.required_features,
-            "optional_features": self.optional_features,
-            "evaluation_metrics": self.evaluation_metrics,
-            "sensitive_columns": self.sensitive_columns,
+            "required_features": list(self.required_features),
+            "optional_features": list(self.optional_features),
+            "evaluation_metrics": list(self.evaluation_metrics),
+            "sensitive_columns": list(self.sensitive_columns),
             "alert_budget": self.alert_budget,
         }
 
